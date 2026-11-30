@@ -1,6 +1,6 @@
 ---
 title: "Our email provider allowed 500 a second. We were sending 14."
-date: 2021-10-20 00:00 +0530
+date: 2026-10-20 00:00 +0530
 categories: [Engineering Stories]
 tags: [performance, backend, notifications, caching]
 pin: true
@@ -55,7 +55,7 @@ The same campaign went from about three hours to about 12 minutes, from roughly 
 
 I made one mistake, and it was a design mistake, not a performance one. We assembled personalized content for every user inside the email, late in the pipeline and in a very dynamic way. That was the expensive part, and caching and precomputing only made an expensive design cheaper.
 
-The simpler answer was to send a small hook, a short email or push that brings the user into the app, and let the app build the up-to-date content on demand. It is cheaper, easier to build.
+The simpler answer was to send a small hook, a short email or push that brings the user into the app, and let the app build the up-to-date content on demand. It is cheaper and easier to build.
 
 ## What I took from it
 
