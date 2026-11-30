@@ -24,7 +24,7 @@ only the pieces that reflect how I think about systems, trade-offs, and design.
       <div class="card-body">
         <h5 class="card-title">Threadsmith</h5>
         <p class="card-text">
-          Designing a small writing tool with clear constraints and intentional simplicity.
+          A small tool I built to split my post summaries into tweet-sized threads. It deliberately never posts on my behalf.
         </p>
 
         <a href="{{ '/work/threadsmith' | relative_url }}">
